@@ -1,0 +1,6 @@
+{
+  "name": "CIMOL OR TAKOYAKI",
+  "description": "Sistem Informasi Geografis (SIG/GIS) dan Pemesanan Online UMKM Kuliner Cimol & Takoyaki di Balun Ijuk, Kabupaten Bangka.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
